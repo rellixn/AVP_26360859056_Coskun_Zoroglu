@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Hazırlayan** | [Ad Soyad] |
-| **Öğrenci No / Şube** | [Öğrenci No] / [Şube] |
+| **Hazırlayan** | Coşkun Zoroğlu |
+| **Öğrenci No / Şube** | 26360859056 |
 | **Çalışma şekli** | Bireysel |
 | **Dil** | C (C11) |
 
@@ -132,7 +132,6 @@ Proje tek bir kaynak dosyadan (`main.c`) oluşur.
 - **Pointer aritmetiği:** Dizi elemanlarına köşeli parantez yerine `*(dizi + i)` ile erişilir. Malzeme dizileri ve kullanıcıdan alınan değerler fonksiyonlara pointer olarak gönderilir.
 - **Dinamik bellek:** Her deneyde 8 elemanlı sonuç dizisi `malloc` ile ayrılır, ayırma başarısızsa (`NULL`) uyarı verilir, yazdırma bitince `free` ile serbest bırakılır.
 - **Ortak karşılaştırma fonksiyonu:** En yüksek/en düşük malzeme tüm deneylerde `enBuyukKucuk` ile bulunur. Karşılaştırma işaretli değerlerle yapılır, eşitlikte indisi küçük olan malzeme seçilir.
-- **Struct kullanılmamıştır;** malzeme bilgileri aynı indisli paralel dizilerde tutulur.
 
 ---
 
@@ -150,13 +149,6 @@ Proje tek bir kaynak dosyadan (`main.c`) oluşur.
 
 ---
 
-## Bilinen Sınırlamalar
-
-- Sayı beklenen yere harf girilirse `scanf` değeri okuyamaz; bu durum şu an ayrıca ele alınmamıştır.
-- Konsol çıktıları Türkçe karakter içermez (ASCII).
-- Başlangıç sıcaklığı istenmediği için Deney 1 ve 2'de "son sıcaklık" gösterilmez, yalnızca değişim hesaplanır.
-
----
 
 
 ## Dosyalar
